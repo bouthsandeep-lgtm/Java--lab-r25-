@@ -17,3 +17,8 @@ Features:
 - Uses ArrayList and HashMap
 
 Tech: Java, Jvdroid
+
+## Student Management System
+- CRUD operations with ArrayList + HashMap
+- Data saved using Serialization to file
+- File: StudentManagementSystem.java
