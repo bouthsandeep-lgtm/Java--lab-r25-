@@ -7,3 +7,13 @@ JNTUH R25 CSE Java lab programs
     - ValidAnagram.java 
     - GroupAnagrams.java
     -Main.java
+# Student Management System - Java
+
+A console-based Student Management System built in Java.
+
+Features:
+- Add, View, Search, Delete Students
+- Data saved to file using Serialization
+- Uses ArrayList and HashMap
+
+Tech: Java, Jvdroid
